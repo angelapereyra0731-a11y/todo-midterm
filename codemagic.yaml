@@ -16,9 +16,6 @@ workflows:
       - name: Generate Hive adapters
         script: |
           dart run build_runner build --delete-conflicting-outputs
-      - name: Generate launcher icons
-        script: |
-          dart run flutter_launcher_icons
       - name: Install pods
         script: |
           find . -name "Podfile" -execdir pod install \;
